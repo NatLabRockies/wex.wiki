@@ -5,11 +5,14 @@ DView can load EnergyPlus .sql files just like ResultsViewer.  Please download D
 <Link to DView installer for Windows>
 <Link to DView installer for Mac>
 <Link to DView installer for Linux>
+
 The Hourly, Daily, and Monthly graphs allow you to turn variables on or off with a single click, and to zoom and pan very easily. DView has the ability to display simultaneous line and stacked areas as demonstrated in the Hourly graph below.
 ******************************
+
 Hourly graph
 
 Daily and Monthly time series graphs are automatically created by averaging or summing the hourly data:
+
 ******************************
 Hourly graph
 ******************************
