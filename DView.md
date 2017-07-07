@@ -1,6 +1,6 @@
 **DView** is used by **OpenStudio** and **BEopt** for visualizing hourly simulation output. It is also available as a standalone application for visual analysis of time-series data at any timestep (e.g., hourly or sub-hourly). DView opens CSV files and also recognizes several weather data file formats, including TMY2, TMY3, and EPW files. See the data file template for more detail.
 
-DView automatically displays data in a variety of graphical/tabular formats. You can click on the thumbnail images for larger screenshots.
+DView automatically displays data in a variety of graphical/tabular formats.
 
 The **Hourly**, **Daily**, and **Monthly** graphs allow you to turn variables on or off with a single click, and to zoom and pan very easily. DView has the ability to display simultaneous line and stacked areas as demonstrated in the Hourly graph below.
 
