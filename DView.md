@@ -26,9 +26,8 @@ The **Statistics** table shows annual or monthly statistical values (e.g., mean,
 The **PDF/CDF** graph shows the Probability Distribution Function (PDF) and Cumulative Distribution Function (CDF) for the dataset. These functions are useful to illustrate the distribution and spread of values for a given variable:
 ![pdfCdf](https://user-images.githubusercontent.com/4974134/27975241-a2afdbb2-631e-11e7-9d95-cd43f4b94add.png)PDF/CDF graph
 
-The Duration curve orders the data from highest value to lowest value. By doing so, one can quickly identify, for example, the number of hours for which the variable is above or below a certain threshold:
+The **Duration** curve orders the data from highest value to lowest value. By doing so, one can quickly identify, for example, the number of hours for which the variable is above or below a certain threshold:
 ![durationCurve](https://user-images.githubusercontent.com/4974134/27975247-a2d01fda-631e-11e7-9828-15de420ffe88.png)Duration curve graph
 
-The Scatter plot allows graphing one or more y-axis variable against an x-axis variable. For example, the below graph shows a scatter plot for space heating and space cooling in a building as a function of outdoor drybulb temperature. It can also be useful to compare measured data against simulated data (for which the "line of perfect agreement" can also be displayed).
-******************************
-Scatter plot
+The **Scatter** plot allows graphing one or more y-axis variable against an x-axis variable. For example, the below graph shows a scatter plot for space heating and space cooling in a building as a function of outdoor drybulb temperature. It can also be useful to compare measured data against simulated data (for which the "line of perfect agreement" can also be displayed).
+![scatterPlot](https://user-images.githubusercontent.com/4974134/27975246-a2cc82bc-631e-11e7-9a54-397df3f12812.png)Scatter plot
