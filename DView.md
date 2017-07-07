@@ -17,15 +17,13 @@ If the underlying data is sub-hourly, an additional **Time Series** graph displa
 The Heat Map graph displays a whole year of data at once, with the day of the year on the x-axis and time of day on the y-axis, so that each time step corresponds to a small rectangle. That rectangle gets assigned a color based on the value in that time step. Using this format, it is possible to identify both diurnal and seasonal patterns. The example below shows the direct normal solar radiation in Boulder, Colorado from the TMY2 data set. The image shows that the days are longer in the summer than in the winter, the most intense direct radiation values tend to occur in the spring and fall, and summer afternoons tend to be cloudy:
 ![heatMap](https://user-images.githubusercontent.com/4974134/27975248-a2d428f0-631e-11e7-99a8-ecb338352df0.png)Heat map graph
 
-The Profile graph illustrates average daily profiles for each month of the year (with the ability to also show an annual average daily profile). The graph below demonstrates daily profiles for electric cooling and gas heating in a building:
-******************************
-Profile graph
+The **Profile** graph illustrates average daily profiles for each month of the year (with the ability to also show an annual average daily profile). The graph below demonstrates daily profiles for electric cooling and gas heating in a building:
+![profileGraph](https://user-images.githubusercontent.com/4974134/27975242-a2afe68e-631e-11e7-8396-0856f1935803.png)Profile graph
 
-The Statistics table shows annual or monthly statistical values (e.g., mean, minimum, maximum, sum) for each variable in tabular format:
-******************************
-Statistics table
+The **Statistics** table shows annual or monthly statistical values (e.g., mean, minimum, maximum, sum) for each variable in tabular format:
+![statistics](https://user-images.githubusercontent.com/4974134/27975244-a2c8e792-631e-11e7-8153-71a0107235cd.png)Statistics table
 
-The PDF/CDF graph shows the Probability Distribution Function (PDF) and Cumulative Distribution Function (CDF) for the dataset. These functions are useful to illustrate the distribution and spread of values for a given variable:
+The **PDF/CDF** graph shows the Probability Distribution Function (PDF) and Cumulative Distribution Function (CDF) for the dataset. These functions are useful to illustrate the distribution and spread of values for a given variable:
 ******************************
 PDF/CDF graph
 
