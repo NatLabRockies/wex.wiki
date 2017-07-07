@@ -1,7 +1,6 @@
 The **Hourly**, **Daily**, and **Monthly** graphs allow you to turn variables on or off with a single click, and to zoom and pan very easily. DView has the ability to display simultaneous line and stacked areas as demonstrated in the Hourly graph below.
 
 ![dualHourlyGraph](https://user-images.githubusercontent.com/4974134/27975245-a2cb2c64-631e-11e7-8beb-4ce6cd4fd689.png)Hourly graph
-******************************
 
 **Daily** and **Monthly** time series graphs are automatically created by averaging or summing the hourly data:
 ![hourlyGraph](https://user-images.githubusercontent.com/4974134/27975250-a2f08324-631e-11e7-9f4a-e63b34091e46.png)
@@ -13,10 +12,10 @@ Daily graph
 ![monthlyGraph](https://user-images.githubusercontent.com/4974134/27975243-a2b50830-631e-11e7-9719-c261b50a6e01.png)
 Monthly graph
 
-If the underlying data is sub-hourly, an additional Time Series graph displays the raw data and the Hourly graph becomes the result of averaging or summing. If the underlying data is multi-hourly (for example, a 3-hour timestep), a Time Series graph displays the raw data, there is no Hourly graph, and the Monthly graph is the result of averaging or summing the time series data
+If the underlying data is sub-hourly, an additional **Time Series** graph displays the raw data and the Hourly graph becomes the result of averaging or summing. If the underlying data is multi-hourly (for example, a 3-hour timestep), a **Time Series** graph displays the raw data, there is no Hourly graph, and the Monthly graph is the result of averaging or summing the time series data
+
 The Heat Map graph displays a whole year of data at once, with the day of the year on the x-axis and time of day on the y-axis, so that each time step corresponds to a small rectangle. That rectangle gets assigned a color based on the value in that time step. Using this format, it is possible to identify both diurnal and seasonal patterns. The example below shows the direct normal solar radiation in Boulder, Colorado from the TMY2 data set. The image shows that the days are longer in the summer than in the winter, the most intense direct radiation values tend to occur in the spring and fall, and summer afternoons tend to be cloudy:
-******************************
-Heat map graph
+![heatMap](https://user-images.githubusercontent.com/4974134/27975248-a2d428f0-631e-11e7-99a8-ecb338352df0.png)Heat map graph
 
 The Profile graph illustrates average daily profiles for each month of the year (with the ability to also show an annual average daily profile). The graph below demonstrates daily profiles for electric cooling and gas heating in a building:
 ******************************
