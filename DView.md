@@ -1,19 +1,6 @@
-DView: the future ResultsViewer replacement
-For many years, OpenStudio has included ResultsViewer to visualize timeseries data.  The plan for the next OpenStudio release (2.3.0) is to replace ResultsViewer with a visualization tool called DView, which was originally developed for viewing Residential Building and Solar data.   DView brings additional capabilities that ResultsViewer does not have, including IP unit conversion, CSV data export, image export, EPW weather file visualization, two synchronized views, stacked timeseries, average profiles, overview statistics, histograms, cumulative density plots, duration curves, and scatter plots.  
-
-DView can load EnergyPlus .sql files just like ResultsViewer.  Please download DView via the links below, try it out, and send any feedback you may have.
-<Link to DView installer for Windows>
-<Link to DView installer for Mac>
-<Link to DView installer for Linux>
-
 The Hourly, Daily, and Monthly graphs allow you to turn variables on or off with a single click, and to zoom and pan very easily. DView has the ability to display simultaneous line and stacked areas as demonstrated in the Hourly graph below.
-[[https://user-images.githubusercontent.com/4974134/27975245-a2cb2c64-631e-11e7-8beb-4ce6cd4fd689.png
-Hourly graph]]
-![test](https://user-images.githubusercontent.com/4974134/27975243-a2b50830-631e-11e7-9719-c261b50a6e01.png)
 Daily and Monthly time series graphs are automatically created by averaging or summing the hourly data:
-
-******************************
-Hourly graph
+![dualHourlyGraph](https://user-images.githubusercontent.com/4974134/27975245-a2cb2c64-631e-11e7-8beb-4ce6cd4fd689.png)Hourly graph
 ******************************
 Daily graph	 
 ******************************
