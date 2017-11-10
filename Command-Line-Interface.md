@@ -19,7 +19,9 @@ Using the test data in [test.csv](files/test.csv):
 - Open file in DView with columns labeled "Beam" plotted
 `dview \v "Beam (W/m2)" test.csv`
 
-Of note, the command line help currently indicates that it should be possible to plot multiple columns of data using the `\v` option, but this doesn't appear to be working correct (see issues).  Also, when plotting with `\v`, you must include the units in parenthesis.
+- Open file in DView with two columns "Beam" and "Diffuse" plotted
+`dview \v "Beam (W/m2),Diffuse (W/m2)" test.csv`
 
 
-
+Of note, when plotting with `\v`, you must include the units in parenthesis.
+When plotting multiple columns, delimit the names by a comma and leave no spaces between the comma and the next label
