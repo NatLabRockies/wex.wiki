@@ -1,6 +1,6 @@
-**DView** is used by **OpenStudio** and **BEopt** for visualizing hourly simulation output. It is also available as a standalone application for visual analysis of time-series data at any timestep (e.g., hourly or sub-hourly). DView opens CSV files and also recognizes several weather data file formats, including TMY2, TMY3, and EPW files. See the [data file template](https://beopt.nrel.gov/sites/beopt.nrel.gov/files/exes/DataFileTemplate.pdf) for more detail. DView can also load EnergyPlus .sql files.
+**DView** is used by [**OpenStudio**](https://www.openstudio.net) and [**BEopt**](http://beopt.nrel.gov/) for visualizing hourly simulation output. It is also available as a standalone application for visual analysis of time-series data at any timestep (e.g., hourly or sub-hourly). DView opens CSV files and also recognizes several weather data file formats, including TMY2, TMY3, and EPW files. See the [data file template](https://beopt.nrel.gov/sites/beopt.nrel.gov/files/exes/DataFileTemplate.pdf) for more detail. DView can also load [EnergyPlus](https://energyplus.net/) .sql output files.
 
-DView automatically displays data in a variety of graphical/tabular formats.
+DView automatically displays data in a variety of graphical/tabular formats, and can be driven by a [command line interface](https://github.com/NREL/wex/wiki/Command-Line-Interface).
 
 The **Hourly**, **Daily**, and **Monthly** graphs allow you to turn variables on or off with a single click, and to zoom and pan very easily. DView has the ability to display simultaneous line and stacked areas as demonstrated in the Hourly graph below.
 
