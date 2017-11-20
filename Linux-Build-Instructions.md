@@ -90,7 +90,6 @@ Environment variables store values for programs and processes on your computer. 
 <td>LKDIR</td><td>/path/to/lk/</td>
 </tr><tr>
 <td>WEXDIR</td><td>/path/to/wex</td> 
-</tr><tr>
 </tr></table>
 
 ### Set environment variables in your .bashrc
