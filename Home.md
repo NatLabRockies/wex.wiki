@@ -1,4 +1,4 @@
-WEX is a library of extensions to the [wxWidgets](https://www.wxwidgets.org/) cross-platform user interface (UI) library. These extensions are for custom UI widgets and tools originally developed for the National Renewable Energy Laboratory's [System Advisor Model (SAM)](https://sam.nrel.gov).
+WEX is a library of extensions to the [wxWidgets](https://www.wxwidgets.org/) cross-platform user interface (UI) library. These extensions are for custom UI widgets and tools originally developed for the National Laboratory of the Rockies' [System Advisor Model (SAM)](https://sam.nrel.gov).
 
 WEX contains libraries for generating PDFs, performing advanced font rendering, interacting with Microsoft Excel (Windows only), performing OpenGL rendering, interacting with JSON and performing cURL requests.  The library contains custom widgets, such as a month-by-hour interface for year-long hourly datasets, an extended wxGrid, custom radio choice widgets and more.
 
